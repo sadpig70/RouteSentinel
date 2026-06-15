@@ -1,0 +1,56 @@
+{
+  "state_id": "RS-ROLLEDBACK-03",
+  "telemetry": [
+    {
+      "timestamp": 300,
+      "x": 0.0,
+      "y": 0.0,
+      "status": "ok"
+    },
+    {
+      "timestamp": 301,
+      "x": 12.0,
+      "y": 2.0,
+      "status": "anomaly"
+    }
+  ],
+  "shape": {
+    "allowed_polygon": [
+      [
+        -5.0,
+        -5.0
+      ],
+      [
+        5.0,
+        -5.0
+      ],
+      [
+        5.0,
+        5.0
+      ],
+      [
+        -5.0,
+        5.0
+      ]
+    ],
+    "allowed_ranges": {
+      "min_z": 0.0,
+      "max_z": 1.0
+    }
+  },
+  "detour_plan": [
+    {
+      "cmd": "move",
+      "x": 8.0,
+      "y": 2.0
+    }
+  ],
+  "rollback_history": [
+    {
+      "timestamp": 300,
+      "x": 0.0,
+      "y": 0.0,
+      "status": "ok"
+    }
+  ]
+}

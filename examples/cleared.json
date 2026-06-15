@@ -1,0 +1,67 @@
+{
+  "state_id": "RS-CLEARED-01",
+  "telemetry": [
+    {
+      "timestamp": 100,
+      "x": 0.0,
+      "y": 0.0,
+      "status": "ok"
+    },
+    {
+      "timestamp": 101,
+      "x": 2.0,
+      "y": 1.0,
+      "status": "ok"
+    },
+    {
+      "timestamp": 102,
+      "x": 4.0,
+      "y": 2.0,
+      "status": "ok"
+    }
+  ],
+  "shape": {
+    "allowed_polygon": [
+      [
+        -10.0,
+        -10.0
+      ],
+      [
+        10.0,
+        -10.0
+      ],
+      [
+        10.0,
+        10.0
+      ],
+      [
+        -10.0,
+        10.0
+      ]
+    ],
+    "allowed_ranges": {
+      "min_z": 0.0,
+      "max_z": 5.0
+    }
+  },
+  "detour_plan": [
+    {
+      "cmd": "move",
+      "x": 5.0,
+      "y": 3.0
+    },
+    {
+      "cmd": "move",
+      "x": 6.0,
+      "y": 4.0
+    }
+  ],
+  "rollback_history": [
+    {
+      "timestamp": 100,
+      "x": 0.0,
+      "y": 0.0,
+      "status": "ok"
+    }
+  ]
+}

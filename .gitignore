@@ -1,0 +1,14 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Ledger files
+*.jsonl
+
+# User environments
+.env
+.venv/
+env/
+venv/
+ENV/
