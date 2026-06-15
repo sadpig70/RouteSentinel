@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/RouteSentinel_hero.png" alt="RouteSentinel robot detour and rollback guard banner" width="100%">
+</p>
+
 # RouteSentinel
 
 RouteSentinel is an edge robotics control evaluation engine that checks robot telemetry trajectory deviations, simulates detour plans in a sandboxed logical pipeline, and verifies fallback rollbacks.
